@@ -1,0 +1,289 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "H0_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "H1_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "H_uniform_14",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "H_epal_and_rmirror",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "intertwining_all_len_le_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prefix_lengths_0_to_9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "base_prefixes_exact",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "four_step_recurrence_1_to_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "length_doubling_bound_1_to_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "normalization_agrees",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "u_prefix_len_196",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "u_prefix_not_sturmian",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_phi1_at_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_phi2_at_35",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "mismatch_phik_ge3_at_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "column_identities_q_0_to_13",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "short_table_52_pairs_4_hits",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "offset_table_208_tuples_4_hits",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "family_exploration_k1_to_k5",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "family_k_max",
+      "note": "input_param: Upper k in diagnostic H_k = phi_k o mu exploration",
+      "raw": "5"
+    },
+    {
+      "key": "k_checked_max",
+      "note": "input_param: Upper k checked explicitly for phi_k mismatch",
+      "raw": "24"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "closure_chain_rows": "1 & $0$ & $E$ & $01$ & 2 & --- \\\\\n2 & $1$ & $R$ & $0110$ & 4 & $4/2 \\le 2$ \\\\\n3 & $1$ & $R$ & $\\varphi_2(0)$ & 7 & $7/4 \\le 2$ \\\\\n4 & $1$ & $E$ & $H(0)$ & 14 & $14/7 \\le 2$ \\\\\n5 & $1$ & $R$ & $H(x_1)$ & 28 & $28/14 \\le 2$ \\\\\n6 & $1$ & $E$ & $H(x_2)$ & 56 & $56/28 \\le 2$ \\\\\n7 & $1$ & $E$ & $H(x_3)$ & 98 & $98/56 \\le 2$ \\\\\n8 & $1$ & $R$ & $H^2(0)$ & 196 & $196/98 \\le 2$ \\\\",
+    "family_exploration_rows": "1 & 8 & 3 & $(ERERER)^\\omega$ & none ($\\mu^3$) & Fixed by $\\varphi_1$ \\\\\n2 & 14 & 4 & $(ERREREER)^\\omega$ & index 35 & Lean-proved ($k=2$) \\\\\n3 & 20 & 5 & $(ERRREREEER)^\\omega$ & index 50 & Finite check only \\\\\n4 & 26 & 6 & $(ERRRREREEEER)^\\omega$ & index 65 & Finite check only \\\\\n5 & 32 & 7 & $(ERRRRREREEEEER)^\\omega$ & index 80 & Finite check only \\\\"
+  },
+  "values": {
+    "family_k_max": {
+      "auxiliary": false,
+      "key": "family_k_max",
+      "note": "input_param: Upper k in diagnostic H_k = phi_k o mu exploration",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "intertwining_words": {
+      "auxiliary": false,
+      "key": "intertwining_words",
+      "note": "Exact intertwining check on all binary words of length <= 8",
+      "ratio": null,
+      "raw": "511",
+      "tex": "511",
+      "word": "five hundred eleven"
+    },
+    "k_checked_max": {
+      "auxiliary": false,
+      "key": "k_checked_max",
+      "note": "input_param: Upper k checked explicitly for phi_k mismatch",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "mismatch_idx_phi1": {
+      "auxiliary": false,
+      "key": "mismatch_idx_phi1",
+      "note": "First mismatch index vs phi_1(u)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "mismatch_idx_phi2": {
+      "auxiliary": false,
+      "key": "mismatch_idx_phi2",
+      "note": "First mismatch index vs phi_2(u)",
+      "ratio": null,
+      "raw": "35",
+      "tex": "35",
+      "word": "thirty-five"
+    },
+    "mismatch_idx_phik": {
+      "auxiliary": false,
+      "key": "mismatch_idx_phik",
+      "note": "First mismatch index vs phi_k(u), k >= 3",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "offset_table_cases": {
+      "auxiliary": false,
+      "key": "offset_table_cases",
+      "note": "Exhaustive 8-letter window tuples (k <= 12)",
+      "ratio": null,
+      "raw": "208",
+      "tex": "208",
+      "word": "two hundred eight"
+    },
+    "offset_table_hits": {
+      "auxiliary": false,
+      "key": "offset_table_hits",
+      "note": "Matches in offset_table (all at half-shift k = 6)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "short_table_cases": {
+      "auxiliary": false,
+      "key": "short_table_cases",
+      "note": "Exhaustive (t, k, a) triples in short_table",
+      "ratio": null,
+      "raw": "52",
+      "tex": "52",
+      "word": "fifty-two"
+    },
+    "short_table_hits": {
+      "auxiliary": false,
+      "key": "short_table_hits",
+      "note": "Palindromic hits in short_table (all with a = t_bar(1))",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "x1_len": {
+      "auxiliary": false,
+      "key": "x1_len",
+      "note": "Length of x_1 = 01",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "x2_len": {
+      "auxiliary": false,
+      "key": "x2_len",
+      "note": "Length of x_2 = 0110",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "x3_len": {
+      "auxiliary": false,
+      "key": "x3_len",
+      "note": "Length of x_3 = phi_2(0)",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "x4_len": {
+      "auxiliary": false,
+      "key": "x4_len",
+      "note": "Length of x_4 = H(0)",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "x5_len": {
+      "auxiliary": false,
+      "key": "x5_len",
+      "note": "Length of x_5 = H(x_1)",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "x6_len": {
+      "auxiliary": false,
+      "key": "x6_len",
+      "note": "Length of x_6 = H(x_2)",
+      "ratio": null,
+      "raw": "56",
+      "tex": "56",
+      "word": "fifty-six"
+    },
+    "x7_len": {
+      "auxiliary": false,
+      "key": "x7_len",
+      "note": "Length of x_7 = H(x_3)",
+      "ratio": null,
+      "raw": "98",
+      "tex": "98",
+      "word": "ninety-eight"
+    },
+    "x8_len": {
+      "auxiliary": false,
+      "key": "x8_len",
+      "note": "Length of x_8 = H^2(0)",
+      "ratio": null,
+      "raw": "196",
+      "tex": "196",
+      "word": "one hundred ninety-six"
+    },
+    "x9_len": {
+      "auxiliary": false,
+      "key": "x9_len",
+      "note": "Length of x_9 = H(x_5)",
+      "ratio": null,
+      "raw": "392",
+      "tex": "392",
+      "word": "three hundred ninety-two"
+    }
+  }
+}

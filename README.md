@@ -1,4 +1,4 @@
-# Refutation of Conjecture 9 of Dvořáková and Velká (`Arxiv1701_04472`)
+# Refutation of Dvořáková–Velká Conjecture 9 on Generalized Pseudostandard Fixed Points
 
 Standalone pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`, zero umbrella imports, zero `sorry` outside `Challenge.lean`, zero `native_decide`, standard axioms `{propext, Classical.choice, Quot.sound}` only) formalization refuting Conjecture 9 of Ľ. Dvořáková and T. Velká, *Fixed points of morphisms among binary generalized pseudostandard words*, `arXiv:1701.04472v1`, Section 4, p. 6 (published as T. Velká and Ľ. Dvořáková, *Integers* **18** (2018), #A21, Conjecture 1, p. 9).
 
